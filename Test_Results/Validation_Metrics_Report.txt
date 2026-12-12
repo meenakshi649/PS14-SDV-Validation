@@ -1,0 +1,24 @@
+
+SOFTWARE DEFINED VEHICLE VALIDATION
+VALIDATION METRICS REPORT
+
+Project: PS 14 - Software Defined Vehicle Validation
+
+1. Total Simulated Readings: 100
+2. Normal Readings: 49
+3. Fault Readings: 51
+4. Pass Rate: 49%
+5. Failure Rate: 51%
+
+VALIDATION SUMMARY:
+
+The battery management system generated 100 simulated sensor readings. Out of these, 49 readings were classified as NORMAL and 51 readings were classified as FAULT.
+
+The system identifies abnormal battery conditions using predefined voltage and temperature thresholds.
+
+These results demonstrate the basic fault classification and validation metrics functionality of the prototype.
+
+NOTE:
+The dataset and threshold values are simulated for demonstration purposes. These results are not real vehicle test measurements.
+
+Status: Successfully Executed.

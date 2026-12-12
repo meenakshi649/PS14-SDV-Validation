@@ -1,0 +1,10 @@
+test_reproducible_data (__main__.TestBatteryRegression.test_reproducible_data) ... ok
+test_required_columns (__main__.TestBatteryRegression.test_required_columns) ... ok
+test_sample_count (__main__.TestBatteryRegression.test_sample_count) ... ok
+test_sensor_value_ranges (__main__.TestBatteryRegression.test_sensor_value_ranges) ... ok
+test_status_classification (__main__.TestBatteryRegression.test_status_classification) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.019s
+
+OK

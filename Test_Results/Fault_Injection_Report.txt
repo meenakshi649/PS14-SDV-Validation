@@ -1,0 +1,14 @@
+FAULT INJECTION RESULTS
+ Voltage  Temperature  Current  SOC        Fault
+     380           30       40   80       NORMAL
+     300           35       50   70  LOW VOLTAGE
+     420           32       45   60 HIGH VOLTAGE
+     370           60       70   50  OVERHEATING
+
+Fault Summary:
+Fault
+NORMAL          1
+LOW VOLTAGE     1
+HIGH VOLTAGE    1
+OVERHEATING     1
+Name: count, dtype: int64

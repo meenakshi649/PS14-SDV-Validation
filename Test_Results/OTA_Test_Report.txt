@@ -1,0 +1,30 @@
+
+SOFTWARE DEFINED VEHICLE VALIDATION
+OTA AUTOMATED TEST REPORT
+
+Project: PS 14 - Software Defined Vehicle Validation
+
+Total Test Cases: 5
+Passed Test Cases: 5
+Failed Test Cases: 0
+
+TEST RESULTS:
+
+1. Genuine Firmware Validation: PASSED
+2. Modified Firmware Detection: PASSED
+3. Newer Version Compatibility: PASSED
+4. Older Version Rejection: PASSED
+5. Same Version Rejection: PASSED
+
+SUMMARY:
+
+All five automated OTA test cases executed successfully.
+
+The tests verified firmware integrity checking and software version compatibility logic.
+
+Result: ALL TESTS PASSED.
+
+NOTE:
+These tests validate simulated OTA logic and do not perform actual vehicle firmware updates.
+
+Status: Successfully Executed.

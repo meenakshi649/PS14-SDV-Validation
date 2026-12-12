@@ -1,0 +1,13 @@
+RISK-BASED TEST PRIORITISATION
+       Fault  Severity  Occurrence  Detection Difficulty  Risk Priority Number Priority
+ LOW VOLTAGE         8           5                     4                   160   MEDIUM
+HIGH VOLTAGE         9           4                     5                   180   MEDIUM
+ OVERHEATING        10           6                     7                   420     HIGH
+      NORMAL         1           1                     1                     1      LOW
+
+Priority Summary:
+Priority
+MEDIUM    2
+HIGH      1
+LOW       1
+Name: count, dtype: int64
