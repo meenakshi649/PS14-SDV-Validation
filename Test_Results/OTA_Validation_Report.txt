@@ -1,0 +1,28 @@
+
+
+SOFTWARE DEFINED VEHICLE VALIDATION
+OTA UPDATE VALIDATION REPORT
+
+Project: PS 14 - Software Defined Vehicle Validation
+
+TEST RESULTS:
+
+1. Genuine Firmware Integrity: PASSED
+2. Modified Firmware Detection: PASSED
+3. Version Compatibility: PASSED
+4. Update Failure Simulation: PASSED
+5. Rollback Simulation: PASSED
+
+SUMMARY:
+
+The OTA validation module checks firmware content integrity using SHA-256 hashing.
+
+It successfully identifies modified firmware by comparing its checksum with the original firmware checksum.
+
+The module also checks software version compatibility and demonstrates simulated update failure recovery through rollback to the previous version.
+
+NOTE:
+This is a software simulation. It does not perform actual firmware installation, digital signature authentication or vehicle ECU rollback.
+
+Status: Successfully Executed.
+
